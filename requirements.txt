@@ -3,9 +3,12 @@ beautifulsoup4
 curl_cffi
 ddddocr
 lxml
-newspaper
+# newspaper: 代码未引用，且无 cp313 wheel（构建失败），已移除
 Pillow
 readability-lxml
 requests
 requests_cache
 trafilatura
+
+# 2026-11-12 依赖治理补充（启动验证缺口）
+playwright
