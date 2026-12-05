@@ -1,0 +1,12 @@
+# 知识资产声明 —— webcopier 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: webcopier
+role: 全功能网页正文抓取程序，支持多种提取方式和完善的反爬系统。
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
